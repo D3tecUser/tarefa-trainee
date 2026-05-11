@@ -73,26 +73,6 @@ A aplicação deve subir na porta `8080`.
 - `PATCH /tickets/{id}/cancel`
 - `DELETE /tickets/{id}`
 
-## Sugestão de refatoração para a aula
-
-1. Criar enums `TicketStatus` e `TicketPriority`
-2. Trocar `String` por `Enum` na entidade
-3. Criar DTO `CreateTicketRequest`
-4. Adicionar validação com `@NotBlank` e `@NotNull`
-5. Criar `TicketService`
-6. Mover regras de negócio para o Service
-7. Impedir transições inválidas de status:
-   Novo chamado sempre começa como `OPEN`
-   Apenas `OPEN` pode ir para `IN_PROGRESS`
-   Apenas `IN_PROGRESS` pode ir para `DONE`
-   `DONE` não pode ser cancelado
-   `CANCELED` não pode ser iniciado nem finalizado
-8. Melhorar respostas HTTP com `ResponseEntity`:
-   `POST` deve retornar `201 Created`
-   `DELETE` deve retornar `204 No Content`
-9. Criar exceções específicas
-10. Criar `GlobalExceptionHandler` com `@RestControllerAdvice`
-
 ## Desafio final sugerido
 
 Implementar:
