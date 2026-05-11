@@ -1,0 +1,4 @@
+com/d3tec/ticketapi/model/Ticket.class
+com/d3tec/ticketapi/TicketApiApplication.class
+com/d3tec/ticketapi/repository/TicketRepository.class
+com/d3tec/ticketapi/controller/TicketController.class
